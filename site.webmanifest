@@ -1,0 +1,12 @@
+{
+  "name": "Studio de Gravação Fabio Huntter",
+  "short_name": "Fabio Huntter",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#080A12",
+  "theme_color": "#080A12",
+  "icons": [
+    { "src": "assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
