@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="420" height="80" role="img" aria-labelledby="t">
+  <title id="t">Fabio Huntter — Studio de Gravação</title>
+  <defs>
+    <linearGradient id="g" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#35D9FF"/><stop offset=".45" stop-color="#168BFF"/><stop offset="1" stop-color="#B45CFF"/></linearGradient>
+    <linearGradient id="w" x1="16" y1="0" x2="50" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#35D9FF"/><stop offset="1" stop-color="#B45CFF"/></linearGradient>
+  </defs>
+  <g transform="translate(4 8)">
+    <path d="M32 4.5 55.8 18.25v27.5L32 59.5 8.2 45.75v-27.5Z" fill="none" stroke="url(#g)" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M32 10.5 50.6 21.25v21.5L32 53.5 13.4 42.75v-21.5Z" fill="url(#g)" opacity=".1"/>
+    <g fill="none" stroke="url(#w)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 20v24M18 20h11"/><path d="M18 32h4.5l2.4-4.5 2.8 9 2.8-13 2.8 15 2.6-9.5L39 32h8.5"/><path d="M39 20v24M47.5 20v24"/>
+    </g>
+  </g>
+  <text x="84" y="42" fill="#FFFFFF" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="5.4">FABIO HUNTTER</text>
+  <text x="85" y="62" fill="#35D9FF" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="10.5" letter-spacing="3.6">STUDIO DE GRAVAÇÃO</text>
+</svg>
